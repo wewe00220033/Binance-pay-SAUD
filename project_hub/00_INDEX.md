@@ -1,6 +1,6 @@
 # 🗂️ لوحة التحكم المركزية للمشروع (`project_hub`)
 
-> المجلد ده هو **نقطة المرجع الوحيدة** المحدثة بالكامل (خلاصة 25 مراجعة وفحص ومخطط موقع متكامل بتاريخ 2026-12-12) لكل ما يخص مشروع الـ OSINT وبوابة الدفع: الروابط، البرومبتات، القرارات المفتوحة والمقفولة والنهائية، النواقص، وخطة الاختبار.
+> المجلد ده هو **نقطة المرجع الوحيدة** المحدثة بالكامل (خلاصة 25 مراجعة رسمية + متطلبات الواجهة المدمجة وخيار منصة المعلمين بتاريخ 2026-12-12) لكل ما يخص المشروع وبوابة الدفع: الروابط، البرومبتات، القرارات المفتوحة والمقفولة والنهائية، النواقص، وخطة الاختبار.
 
 ---
 
@@ -9,7 +9,7 @@
 1. **[01_SITES_AND_LINKS.md](file:///d:/SMS/.binance_pay/project_hub/01_SITES_AND_LINKS.md)**
    - الترتيب النهائي المحدّث لكل المسارات والروابط (`Bcon Global`، `Paymento`، `ATLOS`، `Shieldz`، `NOWPayments`، `BTCPay`، `Whop`، `Moyasar`، `Tap`، `PayTabs/Paymes+`، `Wert`، `Paybis`، وكروت الشحن والمرفوضات مثل `Lemon Squeezy` المغلقة، `nexapay.one`، `Card2Crypto`، `PayGate.to`، `doctorSIM`، و`GiftCardKSA`).
 2. **[02_PROMPTS_LIBRARY.md](file:///d:/SMS/.binance_pay/project_hub/02_PROMPTS_LIBRARY.md)**
-   - رسائل المتابعة النهائية المحدّثة لبولا وللشريك السعودي + برومبت التحقق المتخصص لأي بديل مستقبلي.
+   - رسائل المتابعة النهائية المحدّثة لبولا (شاملة النسخة المختصرة بالبلدي التي تشرح واجهة الـ 4 خانات مثل `zidPay`) وللشريك السعودي + برومبت التحقق المتخصص لأي بديل مستقبلي.
 3. **[03_DECISIONS_REGISTER.md](file:///d:/SMS/.binance_pay/project_hub/03_DECISIONS_REGISTER.md)**
    - سجل القرارات الكامل المحدّث: **المقفولة نهائياً** (`Requests` / `Transaction Laundering`، كروت الشحن كـ Backend، `PayGate.to`/`Card2Crypto` للإخفاء، `nexapay.one`، `Lemon Squeezy`، `Polar.sh` للـ OSINT)، **المفتوحة الحرجة** (`[Q1..Q4]`)، و**النهائية المعمارية**.
 4. **[04_GAPS_AND_TEST_PLAN.md](file:///d:/SMS/.binance_pay/project_hub/04_GAPS_AND_TEST_PLAN.md)**

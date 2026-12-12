@@ -1,0 +1,14 @@
+# Secrets and local runtime database
+.env
+orders.db
+orders.db-shm
+orders.db-wal
+
+# Python / pytest caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Windows system metadata
+desktop.ini
+Thumbs.db
